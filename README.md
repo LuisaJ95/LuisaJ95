@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Luisa Fernanda Jiménez Ramírez
 ### Industrial Engineer · M.Sc. in Engineering (UdeA, 2027) · Researcher · Data Scientist · Data Analytics Instructor
 
-I'm a researcher at the **ALIADO research group – Analítica e Investigación para la Toma de Decisiones** at **Universidad de Antioquia (UdeA)**. I also teach data analysis in the **EstudIA** program run by the **Alcaldía de Medellín** and **Universidad EAFIT**. In December 2026 I defended my thesis for the **Master's in Engineering at UdeA**, on optimizing food-donation supply chains.
+I'm an industrial engineer working with data analysis, optimization and machine learning. I teach data analysis in the **EstudIA** program run by the **Alcaldía de Medellín** and **Universidad EAFIT**. In December 2026 I defended my thesis for the **Master's in Engineering** at **Universidad de Antioquia (UdeA)**, on optimizing food-donation supply chains.
 
 My research applies **mathematical optimization (LP/MILP)**, **machine learning** and **forecasting** to decisions with social and environmental impact. I work mainly on sustainable supply chains, reducing food loss and waste, and designing public-policy incentives, and I'm interested in how AI can make data analytics accessible to small businesses and learners.
 
